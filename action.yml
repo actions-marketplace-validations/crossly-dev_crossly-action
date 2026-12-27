@@ -11,7 +11,7 @@
 # runner that already has Node, and caches nothing it does not need to.
 
 name: 'Crossly CLI'
-description: 'Run Crossly commands in a workflow — publish, export, check status.'
+description: 'Run Crossly commands in a workflow: publish, export, check status.'
 author: 'Crossly'
 
 branding:
